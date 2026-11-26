@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola Soy Saúl Alexis Alejo Mayorga 
 
-<!--
-**SaulAM17/SaulAM17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en Computación** apasionado por la ciberseguridad y los lenguajes de programacion.
 
-Here are some ideas to get you started:
+## Tecnologías e intereses
+- **Lenguajes:** Python, Java, C++, C#, PHP, HTML.
+- **Herramientas:** Git, GitHub, VS Code.
+- **Quiero aprender:** desarrollo web, IA, ciberseguridad.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Metas académicas y profesionales
+- Corto plazo: Dominar GitHub, Python y hacer mi portafolio profesional.
+- Largo plazo: Trabajas de forma HomeOffice e poder entender el ingles nativo e indio.
+
+## Cómo contactarme
+- Correo: asaul3642@gmail.com
+- LinkedIn: https://www.linkedin.com/in/saul-alexis-alejo-mayorga-75a279440/
